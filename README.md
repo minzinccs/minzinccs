@@ -3,10 +3,11 @@ const profile = {
   name: "ZetvD",
   handle: "@minzinccs",
   pos: "unknown",
-  lang: ["Vietnamese", "English"],
+  lang: ["Vietnamese", "English", "Meow"],
   location: "Vietnam (UTC+7)",
   os: "Windows / Linux",
   status: "preparing caelus initial release",
+  repo: { inwork: 5, stop: 35, focus: ["caelus"] },
   mail: "minzinccs1@gmail.com",
 };
 ```

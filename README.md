@@ -8,6 +8,7 @@ const profile = {
   os: "Windows / Linux",
   status: "preparing caelus initial release",
   repo: { inwork: 5, stop: 35, focus: ["caelus"] },
+  net: { server: "global", ping: "27ms", health: "unstable" },
   mail: "minzinccs1@gmail.com",
 };
 ```

@@ -3,7 +3,7 @@ const profile = {
   name: "ZetvD",
   handle: "@minzinccs",
   pos: "unknown",
-  lang: ["Vietnamese", "English", "Meow"],
+  lang: ["Vietnamese", "English", "Cat"],
   location: "Vietnam (UTC+7)",
   os: "Windows / Linux",
   status: "preparing caelus initial release",

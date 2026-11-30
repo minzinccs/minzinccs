@@ -1,5 +1,14 @@
 ```ts
-const name = "ZetvD"; // @minzinccs
+const profile = {
+  name: "ZetvD",
+  handle: "@minzinccs",
+  pos: "unknown",
+  lang: ["Vietnamese", "English"],
+  location: "Vietnam (UTC+7)",
+  os: "Windows / Linux",
+  status: "preparing caelus initial release",
+  mail: "minzinccs1@gmail.com",
+};
 ```
 
 ```py

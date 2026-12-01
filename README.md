@@ -6,8 +6,8 @@ const profile = {
   lang: ["Vietnamese", "English", "Cat"],
   location: "Vietnam (UTC+7)",
   os: "Windows / Linux",
-  status: "preparing caelus initial release",
-  repo: { inwork: 5, stop: 35, focus: ["caelus"] },
+  status: "preparing caelus & traffic-studio initial release",
+  repo: { inwork: 5, stop: 35, focus: ["caelus", "traffic-studio"] },
   net: { server: "global", ping: "27ms", health: "unstable" },
   mail: "minzinccs1@gmail.com",
 };
